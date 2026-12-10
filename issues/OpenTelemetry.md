@@ -2,7 +2,6 @@
 
 | Repository | Title | UpdatedAt | Labels | Assignee | Comments |
 | --- | --- | --- | --- | --- | --- |
-| [opentelemetry-ruby](https://github.com/open-telemetry/opentelemetry-ruby) | [Make instrument name conflict detection case-insensitive](https://github.com/open-telemetry/opentelemetry-ruby/issues/2357) | 2026-12-08 | bug, good first issue, spec-compliance, metrics, spec:stable | @naveedsajjdawan | 3 |
 | [opentelemetry-ruby](https://github.com/open-telemetry/opentelemetry-ruby) | [Create configuration-specific doc ](https://github.com/open-telemetry/opentelemetry-ruby/issues/1626) | 2026-11-20 | help wanted, keep |  | 2 |
 | [opentelemetry-ruby](https://github.com/open-telemetry/opentelemetry-ruby) | [TruffleRuby Test Exporter test failling](https://github.com/open-telemetry/opentelemetry-ruby/issues/1476) | 2024-10-16 | bug, help wanted, keep | @kaylareopelle | 2 |
 | [opentelemetry-ruby-contrib](https://github.com/open-telemetry/opentelemetry-ruby-contrib) | [Add `http.client.request.duration` metric to ethon gem instrumentation](https://github.com/open-telemetry/opentelemetry-ruby-contrib/issues/2699) | 2026-12-04 | help wanted, instrumentation-ethon | @dipak0000812 | 4 |
